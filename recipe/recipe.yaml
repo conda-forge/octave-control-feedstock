@@ -14,7 +14,7 @@ source:
 build:
   number: 0
   skip:
-    - if: win or osx
+    - if: win
       then: true
   script: |
     tar -czf ${{ name }}-${{ version }}.tar.gz ${{ name }}
