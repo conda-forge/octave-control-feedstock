@@ -12,7 +12,7 @@ source:
   target_directory: ${{ name }}
 
 build:
-  number: 0
+  number: 1
   skip:
     - if: win
       then: true
@@ -48,5 +48,6 @@ about:
   summary: Control system analysis and synthesis tools for GNU Octave, based on the SLICOT library
 
 extra:
+  feedstock-name: octave-control
   recipe-maintainers:
     - arjxn-py
